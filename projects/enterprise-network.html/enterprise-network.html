@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Enterprise Network Infrastructure | Ahmad Hadi Utomo</title>
+        
+        <!--CSS UTAMA WEBSITE -->
+        <link rel="stylesheet" href="../../style.css">
+
+        <!--FONT AWESOME UNTUK IKON-->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    </head>
+
+    <body>
+        <header>
+            <div class="container">
+                <a href="../../index.html" class="project-button">
+                    <i class="fa-solid fa-arrow-left"></i> 
+                    Back To Portofolio
+                </a>
+            </div>
+        </header>
+
+       <section class="section project-detail-hero reveal">
+        <span class="project-label">NETWORK ENGINEERING PROJECT</span>
+
+                    <h1>Enterprise Network Infrastructure Design & Implementation</h1>
+
+                <p class="section-description">
+                    Designing and simulating an enterprise network infrastructure
+                    using Cisco Packet Tracer 8.2.
+                </p>
+
+                <p><strong>Tools:</strong> Cisco Packet Tracer 8.2</p>
+                <p><strong>Project Type:</strong> Network Infrastructure Simulation</p>
+    </section>
+
+    <section class="section project-content reveal">
+            <h2>01. Project Overview</h2>
+
+            <p>
+                This project focuses on designing and implementing a simulated
+                enterprise network connecting a Head Office, Branch Office,
+                Internal departments, Server Network, and External Network.
+            </p>
+
+            <p>
+                The implementation covers Network Segmentation, Dynamic Routing, 
+                IP Address Management, Access Control, Network Security,
+                and NAT/PAT configuration.
+            </p>
+        </section>
+
+        <section class="section project-content reveal">
+            <h2>02. Network Topology</h2>
+
+            <p>
+                The topology represents an enterprise network with multiple
+                routers, switches, VLANs, client devices, and servers.
+            </p>
+
+            <div class="project-image">
+            <img
+            src="../../assets/network-topology.png.png"
+            alt="Enterprise Network Topology">
+            </div>
+        </section>
+
+        <section class="section project-content reveal">
+            <h2>03. VLAN & IP Addressing</h2>
+
+            <div class="grid">
+                <div class="card">
+                    <h3>VLAN 10 - Head Office</h3>
+                    <p>192.168.10.0</p>
+                </div>
+
+                <div class="card">
+                    <h3>VLAN 20 - Finance</h3>
+                    <p>192.168.20.0</p>
+                </div>                
+
+                <div class="card">
+                    <h3>VLAN 30 - Management</h3>
+                    <p>192.168.30.0</p>
+                </div>
+
+                <div class="card">
+                    <h3>VLAN 40 - Guest</h3>
+                    <p>192.168.40.0</p>
+                </div>
+
+                <div class="card">
+                    <h3>VLAN 50 - Branch</h3>
+                    <p>192.168.50.0</p>
+                </div>
+
+                <div class="card">
+                    <h3>VLAN 60 - Server</h3>
+                    <p>192.168.60.0</p>
+                </div>
+            </div>        
+        </section>
+
+        <section class="section project-content reveal">
+            <h2>04. Routing & Network Services</h2>
+
+            <ul>
+                <li>Router-on-a-Stick for inter-VLAN routing.</li>
+                <li>OSPF dynamic routing between Head Office and Branch.</li>
+                <li>DHCP configuration for automatic IP allocation.</li>
+                <li>Static routing for external network connectivity.</li>
+                <li>NAT Overload (PAT) for address translation.</li>
+            </ul>
+        </section>
+
+        <section class="section project-content reveal">
+            <h2>05. Network Security</h2>
+
+            <ul>
+                <li>Guest VLAN access restriction using Extended ACL.</li>
+                <li>Finance VLAN access restrictions.</li>
+                <li>Switch Port Security with sticky MAC addresses.</li>
+                <li>Controlled access between internal network segments.</li>
+            </ul>
+        </section>
+
+        <section class="section project-content reveal">
+            <h2>06. Testing & Verification</h2>
+
+            <ul>
+                <li>Inter-VLAN conectivity testing.</li>
+                <li>OSPF neighbor and routing table verification.</li>
+                <li>DHCP address allocation verification.</li>
+                <li>ACL access restriction testing.</li>
+                <li>NAT/PAT connectivity to the simulated external server.</li>
+            </ul>
+        </section>
+
+        <section class="section project-content reveal">
+            <h2>07. Project Outcome</h2>
+
+            <p>
+                Successfully Implemented simulated enterprise network
+                infrastructure with multiple VLANs, Dynamic Routing,
+                centralized IP Allocation, Access Control, and External
+                Network Connectivity.
+            </p>
+
+
+            <p>
+                This project demonstrates practical knowledge of network
+                infrastructure design, Cisco Router and Switch Configuration,
+                and Network Troubleshooting.
+            </p>
+        </section>
+
+    <footer>
+        <div class="container">
+            <p>© 2026 Ahmad Hadi Utomo | Network Engineering Portofolio</p>
+        </div>
+    </footer>
+
+        <script src="../../script.js"></script>
+
+    </body>
+</html>
