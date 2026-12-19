@@ -573,6 +573,20 @@ mask-image:
     }
 }
 
+/* NAVBAR PROJECT DETAIL */
+.navbar:has( .project-button) {
+    flex-direction: row !important;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.navbar:has(> .project-button) .project-button {
+    margin-top: 0;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
 .logo {
     font-size: 26px;
     font-weight: 800;
